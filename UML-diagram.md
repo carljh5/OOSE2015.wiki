@@ -64,5 +64,3 @@ The Main class is the class from which the ObjectHandler (InputListener) class a
 The method init initialises the scene.
 The method update updates the scene (the updateMove from InputListener is called here).
 The method render draws the scene, depending on the GameMaster state.
-
-// MORE TO COME
