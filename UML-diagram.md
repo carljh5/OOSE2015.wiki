@@ -1,4 +1,4 @@
-# Classes
+# UML
 
 Here is the UML made for the program.
 
