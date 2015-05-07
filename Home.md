@@ -1,6 +1,4 @@
 # Welcome to the OOSE2015, ASTEROIDS-clone wiki!
-
-<br>
 ![](https://cloud.githubusercontent.com/assets/11420942/7513736/afc8fbb8-f4b6-11e4-94e2-c148a25f6cad.png)
 <br>
 **What is OOSE2015, ASTEROIDS-clone?**
